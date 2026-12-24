@@ -11,7 +11,7 @@ do {
     if (score == 0){
         cout << "Goodbye";
         break;
-    }else if (score >= 80){
+    } else if (score >= 80){
         grade = "A";
     } else if (score >= 75){
         grade = "B+";
